@@ -1,0 +1,6 @@
+{
+  "name": "FolioNote",
+  "description": "Offline-first A4 digital notebook inspired by Microsoft OneNote with handwriting, typing, full-screen writing mode, and A4 PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
